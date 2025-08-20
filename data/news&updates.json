@@ -1,0 +1,56 @@
+[
+  {
+    "id": "update-01",
+    "title": "Bungoma County Sports Association Celebrates Regional Victory",
+    "summary": "The Bungoma County Sports Association, a leading partner of our foundation, is celebrating a major victory in the Western Region Football Championship. Their teams' triumph highlights the positive impact of our collaboration in local sports development. Congratulations!",
+    "priority": "High",
+    "image": "images/placeholder.webp",
+    "date": "2025-08-16",
+    "targeted_organization": "Bungoma County Sports Association"
+  },
+  {
+    "id": "update-02",
+    "title": "Future Scholars Foundation Opens New Scholarship Applications",
+    "summary": "The Future Scholars Foundation is now accepting applications for its 2025 scholarship program. We encourage all eligible students to apply and take advantage of this incredible opportunity to further their education. Visit their website for more details.",
+    "priority": "High",
+    "image": "images/placeholder.webp",
+    "date": "2025-08-15",
+    "targeted_organization": "Future Scholars Foundation"
+  },
+  {
+    "id": "update-03",
+    "title": "Community Clean-up Drive a Success with Green Earth Bungoma",
+    "summary": "Thanks to the efforts of Green Earth Bungoma and dedicated volunteers, the recent community clean-up drive was a major success. This initiative helped clean up local areas and raise awareness about environmental conservation.",
+    "priority": "Medium",
+    "image": "images/placeholder.webp",
+    "date": "2025-08-12",
+    "targeted_organization": "Green Earth Bungoma"
+  },
+  {
+    "id": "update-04",
+    "title": "Kibabii CBO Launches New Feeding Program",
+    "summary": "Kibabii CBO has initiated a new feeding program to support underprivileged families in the Kibabii area. We are proud to partner with this organization and support their vital work in the community.",
+    "priority": "Medium",
+    "image": "images/placeholder.webp",
+    "date": "2025-08-10",
+    "targeted_organization": "Kibabii CBO"
+  },
+  {
+    "id": "update-05",
+    "title": "New Partnerships with Rural Development Alliance",
+    "summary": "We are excited to announce a new collaboration with the Rural Development Alliance. This partnership will focus on implementing sustainable projects aimed at improving livelihoods in rural areas.",
+    "priority": "Low",
+    "image": "images/placeholder.webp",
+    "date": "2025-08-05",
+    "targeted_organization": "Rural Development Alliance"
+  },
+  {
+    "id": "update-06",
+    "title": "Upcoming Mentorship Workshop for Women in Leadership",
+    "summary": "Women in Leadership Bungoma is hosting a mentorship workshop for aspiring female leaders. The event will feature a panel of successful women discussing their journeys and offering guidance. Registration is now open!",
+    "priority": "High",
+    "image": "images/placeholder.webp",
+    "date": "2025-08-01",
+    "targeted_organization": "Women in Leadership Bungoma"
+  }
+]

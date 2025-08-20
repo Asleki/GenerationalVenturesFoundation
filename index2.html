@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FullCalendar Events</title>
+    
+    <!-- FullCalendar CSS and JS from CDN -->
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.min.css' rel='stylesheet' />
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js'></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f9;
+        }
+
+        #calendar {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .fc-toolbar-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .fc-daygrid-event {
+            background-color: #0077b6;
+            border-color: #0077b6;
+            color: white;
+            border-radius: 4px;
+            padding: 2px 5px;
+            font-size: 0.8rem;
+        }
+
+        .fc-daygrid-event:hover {
+            opacity: 0.8;
+        }
+
+        /* Responsive styles */
+        @media (max-width: 768px) {
+            #calendar {
+                padding: 10px;
+            }
+            .fc .fc-toolbar-title {
+                font-size: 1.2rem;
+            }
+            .fc-button {
+                font-size: 0.8rem;
+                padding: 0.5em 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id='calendar'></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get the calendar element
+            var calendarEl = document.getElementById('calendar');
+
+            // Mock events data
+            const mockEvents = [
+                {
+                    title: 'Annual Sports Gala',
+                    start: '2025-12-25',
+                    description: 'Celebrate our teams and players.',
+                    color: '#FF6347' // Tomato
+                },
+                {
+                    title: 'Youth Mentorship Workshop',
+                    start: '2026-01-10',
+                    description: 'Career guidance and personal development.',
+                    color: '#4682B4' // SteelBlue
+                },
+                {
+                    title: 'Clean-Up Day Bungoma',
+                    start: '2026-01-20',
+                    description: 'Community-wide clean-up initiative.',
+                    color: '#32CD32' // LimeGreen
+                },
+                {
+                    title: 'Local Business Forum',
+                    start: '2026-02-15',
+                    description: 'Networking for entrepreneurs.',
+                    color: '#FFD700' // Gold
+                },
+                {
+                    title: 'Women\'s Empowerment Seminar',
+                    start: '2026-03-08',
+                    description: 'Seminar on leadership and empowerment.',
+                    color: '#DA70D6' // Orchid
+                },
+                {
+                    title: 'Football Tournament Finals',
+                    start: '2026-03-25',
+                    description: 'Final matches of the annual tournament.',
+                    color: '#FF4500' // OrangeRed
+                },
+            ];
+
+            // Initialize the FullCalendar
+            var calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: 'dayGridMonth', // The default view (month grid)
+                headerToolbar: {
+                    left: 'prev,next today',
+                    center: 'title',
+                    right: 'dayGridMonth,timeGridWeek,timeGridDay'
+                },
+                // Pass the events array directly
+                events: mockEvents,
+                eventClick: function(info) {
+                    alert('Event: ' + info.event.title + '\nDate: ' + info.event.start.toLocaleDateString() + '\nDetails: ' + info.event.extendedProps.description);
+                }
+            });
+
+            // Render the calendar on the page
+            calendar.render();
+        });
+    </script>
+
+</body>
+</html>

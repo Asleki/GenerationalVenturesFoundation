@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Profile - Alex Malunda</title>
+    <meta name="description" content="Meet Alex Malunda, the software developer behind Generational Ventures Foundation website. Learn about his skills, projects, and contact information.">
+    <meta name="author" content="Alex Malunda">
+    
+    <link rel="icon" href="images/gvf-logo.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVK8WpS0P7Z7lT7G1P6fC6dE9X2A8w7a67W4xXQ9Q5d5lM2fP6R8u7g..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/colors.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="main-header">
+        <a href="index.html" class="logo-link">
+            <img src="images/gvf-logo.webp" alt="Generational Ventures Foundation Logo" class="logo">
+            <h1 class="site-title">Generational Ventures Foundation</h1>
+        </a>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="sports.html">Sports & Tournaments <i class="fa fa-caret-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="fixtures.html">Fixtures</a></li>
+                        <li><a href="teams.html">Teams</a></li>
+                        <li><a href="players.html">Players</a></li>
+                        <li><a href="tables.html">Tables</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="community.html">Community & NGOs <i class="fa fa-caret-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="partners.html">Our Partners</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="members.html">Members Login</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <div class="search-container">
+                <input type="text" placeholder="Search..." class="search-input">
+                <i class="fa fa-search search-icon"></i>
+            </div>
+            <a href="donate.html" class="donate-btn">Donate</a>
+            
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle mobile menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+
+            <button id="mode-toggle" class="mode-toggle" aria-label="Toggle light and dark mode">
+                <i class="fa fa-sun light-icon"></i>
+                <i class="fa fa-moon dark-icon"></i>
+            </button>
+        </div>
+    </header>
+    <main class="page-content">
+        <section class="developer-hero">
+            <img src="images/placeholder.webp" alt="Abstract background image for the developer hero section" class="hero-image">
+            <div class="developer-hero-content">
+                <h1>Meet the Developer</h1>
+                <p>Crafting engaging digital experiences with passion and precision.</p>
+            </div>
+        </section>
+
+        <div class="profile-container">
+            <div class="profile-header">
+                <img src="images/profile-placeholder.webp" alt="Photo of the Site Developer, Alex Malunda" class="profile-photo">
+                <h1>Alex Malunda</h1>
+                <p>Junior Developer & Cinephile</p>
+                <div class="social-links">
+                    <a href="https://github.com/Asleki" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/alexmalunda" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://x.com/yourhandle" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter) profile">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <h2 class="section-title">About Me</h2>
+            <div class="content-block">
+                <p>Hello! I'm Alex Malunda, a passionate software developer with a keen interest in creating intuitive and engaging web experiences. My journey into programming began with a fascination for how digital products are built, evolving into a dedication to crafting robust and user-friendly applications.</p>
+                <p>I specialize in front-end technologies like HTML, CSS, and JavaScript, with a strong foundation in responsive design and modern web standards. I have also expanded my skills to include back-end development with Node.js and have experience with C# and various database solutions. I'm committed to continuous learning to stay updated with the latest industry trends.</p>
+            </div>
+
+            <h2 class="section-title">My Projects</h2>
+            <div class="content-block">
+                <p>Here are some of the projects I've developed. Click on a project to learn more!</p>
+                <div class="project-grid" id="projects-container">
+                    <div class="loading-state">Loading projects...</div>
+                    <div class="error-state hidden">Failed to load projects. Please try again later.</div>
+                </div>
+                <div class="text-center">
+                    <a href="dev-projects.html" class="view-all-btn">View All Projects</a>
+                </div>
+            </div>
+
+            <section id="connect-with-me" class="dev-section">
+                <h3>Connect with Me</h3>
+                <p>I'd love to connect! Feel free to reach out through any of the channels below:</p>
+                <ul class="contact-list">
+                    <li>
+                        <a href="mailto:alexmalunda@aol.com" aria-label="Email Alex Malunda">
+                            <i class="fa fa-envelope"></i> alexmalunda@aol.com
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:+254707176595" aria-label="Call Alex Malunda on phone number +254 707 176595">
+                            <i class="fa fa-phone-alt"></i> +254 707 176595
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/alexmalunda" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile of Alex Malunda">
+                            <i class="fa-brands fa-linkedin"></i> linkedin.com/in/alexmalunda
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/Asleki" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Alex Malunda (Asleki)">
+                            <i class="fa-brands fa-github"></i> github.com/Asleki
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/254110029069" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp message to Alex Malunda">
+                            <i class="fa-brands fa-whatsapp"></i> Send me a message
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Generational Ventures Foundation is a non-profit organization dedicated to fostering community growth through sports and education in Bungoma County, Kenya.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="partners.html">Our Partners</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h3>Contact Info</h3>
+                <p><i class="fa fa-map-marker-alt"></i> P.O. Box 1234, Bungoma, Kenya</p>
+                <p><i class="fa fa-envelope"></i> info@generationalventures.org</p>
+                <p><i class="fa fa-phone"></i> +254 712 345 678</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Generational Ventures Foundation. All Rights Reserved.</p>
+            <p>Developed by <a href="developer.html"><strong>Alex Malunda</strong></a></p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/developer.js"></script>
+</body>
+</html>

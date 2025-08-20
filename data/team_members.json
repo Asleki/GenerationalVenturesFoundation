@@ -1,0 +1,67 @@
+[
+    {
+        "id": "member-01",
+        "name": "Erick Omondi",
+        "role": "Chief Executive Officer",
+        "bio": "Erick is a visionary leader with over 15 years of experience in non-profit management and community development. He founded Generational Ventures Foundation with the goal of empowering youth through sports and education.",
+        "image": "images/profile-placeholder.webp",
+        "rating": 5,
+        "review": "Erick's dedication and strategic vision have been the driving force behind the foundation's success. His passion for community empowerment is truly inspiring.",
+        "social": {
+            "twitter": "#",
+            "linkedin": "#"
+        }
+    },
+    {
+        "id": "member-02",
+        "name": "Sarah Atieno",
+        "role": "Head of Projects",
+        "bio": "Sarah manages all foundation projects, from inception to completion. Her expertise ensures that every initiative is executed efficiently and delivers maximum impact to the community.",
+        "image": "images/profile-placeholder.webp",
+        "rating": 5,
+        "review": "Sarah is an incredible project manager. Her attention to detail and commitment to our goals have made our projects run seamlessly and achieve their objectives.",
+        "social": {
+            "twitter": "#",
+            "linkedin": "#"
+        }
+    },
+    {
+        "id": "member-03",
+        "name": "Michael Mwangi",
+        "role": "Lead Web Developer",
+        "bio": "Michael is responsible for all digital platforms, including the website. He ensures the site is functional, secure, and provides a seamless user experience for our members and visitors.",
+        "image": "images/profile-placeholder.webp",
+        "rating": 5,
+        "review": "As a developer, I am impressed by the clean and effective code Michael writes. He's a true professional who consistently delivers high-quality work.",
+        "social": {
+            "twitter": "#",
+            "linkedin": "#"
+        }
+    },
+    {
+        "id": "member-04",
+        "name": "Esther Wanjiku",
+        "role": "Media & Communications Officer",
+        "bio": "Esther captures and shares the foundation's story. She is an expert photographer and content creator, ensuring our community's work is showcased to the world.",
+        "image": "images/profile-placeholder.webp",
+        "rating": 4,
+        "review": "Esther's photos and videos beautifully tell our story. Her ability to capture the emotion and impact of our work is a huge asset to the team.",
+        "social": {
+            "twitter": "#",
+            "linkedin": "#"
+        }
+    },
+    {
+        "id": "member-05",
+        "name": "Daniel Kimani",
+        "role": "Volunteer Coordinator",
+        "bio": "Daniel is the heart of our volunteer network. He recruits, trains, and manages our dedicated volunteers, who are essential to the success of our community initiatives.",
+        "image": "images/profile-placeholder.webp",
+        "rating": 5,
+        "review": "Daniel is an exceptional leader who makes every volunteer feel valued and part of the team. He's always encouraging and ensures we have everything we need to succeed.",
+        "social": {
+            "twitter": "#",
+            "linkedin": "#"
+        }
+    }
+]

@@ -1,0 +1,1228 @@
+[
+  {
+    "id": "player-01",
+    "team_id": "team-01",
+    "name": "Alex Wasike",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 12,
+      "assists": 5,
+      "shots": 40,
+      "shots_on_target": 25,
+      "passes": 150,
+      "tackles": 10,
+      "fouls": 3,
+      "crosses": 5,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 850
+    },
+    "attributes": {
+      "passing": 75,
+      "shooting": 92,
+      "tackling": 50,
+      "stamina": 88,
+      "acceleration": 90,
+      "control": 85,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 178
+    },
+    "rating": 90,
+    "injuries": [],
+    "awards": ["Top Goal Scorer"],
+    "is_captain": true
+  },
+  {
+    "id": "player-02",
+    "team_id": "team-01",
+    "name": "Brian Simiyu",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 3,
+      "assists": 8,
+      "shots": 20,
+      "shots_on_target": 12,
+      "passes": 250,
+      "tackles": 25,
+      "fouls": 5,
+      "crosses": 15,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 90,
+      "shooting": 70,
+      "tackling": 80,
+      "stamina": 95,
+      "acceleration": 85,
+      "control": 92,
+      "strength": 80
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 175
+    },
+    "rating": 88,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-03",
+    "team_id": "team-01",
+    "name": "Patrick Mungai",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 4,
+      "shots": 25,
+      "shots_on_target": 18,
+      "passes": 200,
+      "tackles": 18,
+      "fouls": 4,
+      "crosses": 10,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 85,
+      "shooting": 78,
+      "tackling": 75,
+      "stamina": 90,
+      "acceleration": 88,
+      "control": 89,
+      "strength": 78
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 177
+    },
+    "rating": 86,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-04",
+    "team_id": "team-01",
+    "name": "Stephen Okello",
+    "image": "images/profile-placeholder.webp",
+    "position": "Defender",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 1,
+      "shots": 10,
+      "shots_on_target": 5,
+      "passes": 220,
+      "tackles": 40,
+      "fouls": 7,
+      "crosses": 2,
+      "yellow_cards": 3,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 70,
+      "shooting": 60,
+      "tackling": 95,
+      "stamina": 90,
+      "acceleration": 75,
+      "control": 70,
+      "strength": 92
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 185
+    },
+    "rating": 87,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-05",
+    "team_id": "team-02",
+    "name": "Kelvin Omondi",
+    "image": "images/profile-placeholder.webp",
+    "position": "Goalkeeper",
+    "stats": {
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "shots_on_target": 0,
+      "passes": 50,
+      "tackles": 1,
+      "fouls": 0,
+      "crosses": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "cleansheets": 4,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 60,
+      "shooting": 10,
+      "tackling": 20,
+      "stamina": 80,
+      "acceleration": 75,
+      "control": 85,
+      "strength": 88
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 188
+    },
+    "rating": 82,
+    "injuries": [],
+    "awards": ["Best Goalkeeper"]
+  },
+  {
+    "id": "player-06",
+    "team_id": "team-02",
+    "name": "Peter Ouma",
+    "image": "images/profile-placeholder.webp",
+    "position": "Defender",
+    "stats": {
+      "appearances": 9,
+      "goals": 1,
+      "assists": 0,
+      "shots": 5,
+      "shots_on_target": 2,
+      "passes": 180,
+      "tackles": 35,
+      "fouls": 6,
+      "crosses": 3,
+      "yellow_cards": 3,
+      "red_cards": 0,
+      "minutes_played": 780
+    },
+    "attributes": {
+      "passing": 70,
+      "shooting": 65,
+      "tackling": 90,
+      "stamina": 85,
+      "acceleration": 70,
+      "control": 75,
+      "strength": 90
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 182
+    },
+    "rating": 79,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-07",
+    "team_id": "team-02",
+    "name": "Daniel Juma",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 10,
+      "assists": 5,
+      "shots": 30,
+      "shots_on_target": 20,
+      "passes": 140,
+      "tackles": 8,
+      "fouls": 4,
+      "crosses": 8,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 890
+    },
+    "attributes": {
+      "passing": 75,
+      "shooting": 85,
+      "tackling": 60,
+      "stamina": 90,
+      "acceleration": 92,
+      "control": 88,
+      "strength": 78
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 176
+    },
+    "rating": 85,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-08",
+    "team_id": "team-02",
+    "name": "Chris Mwaniki",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 7,
+      "assists": 6,
+      "shots": 25,
+      "shots_on_target": 15,
+      "passes": 210,
+      "tackles": 20,
+      "fouls": 3,
+      "crosses": 12,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 88,
+      "shooting": 80,
+      "tackling": 75,
+      "stamina": 92,
+      "acceleration": 87,
+      "control": 90,
+      "strength": 82
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 178
+    },
+    "rating": 86,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-09",
+    "team_id": "team-03",
+    "name": "Jane Muthoni",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 4,
+      "assists": 3,
+      "shots": 20,
+      "shots_on_target": 12,
+      "passes": 230,
+      "tackles": 22,
+      "fouls": 4,
+      "crosses": 10,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 890
+    },
+    "attributes": {
+      "passing": 85,
+      "shooting": 75,
+      "tackling": 80,
+      "stamina": 90,
+      "acceleration": 85,
+      "control": 88,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 168
+    },
+    "rating": 82,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-10",
+    "team_id": "team-03",
+    "name": "Sammy Otieno",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 8,
+      "goals": 6,
+      "assists": 2,
+      "shots": 22,
+      "shots_on_target": 15,
+      "passes": 100,
+      "tackles": 5,
+      "fouls": 2,
+      "crosses": 3,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 700
+    },
+    "attributes": {
+      "passing": 70,
+      "shooting": 88,
+      "tackling": 45,
+      "stamina": 80,
+      "acceleration": 90,
+      "control": 80,
+      "strength": 78
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 174
+    },
+    "rating": 85,
+    "injuries": ["Knee Sprain"],
+    "awards": []
+  },
+  {
+    "id": "player-11",
+    "team_id": "team-03",
+    "name": "Lucy Adhiambo",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 4,
+      "shots": 20,
+      "shots_on_target": 10,
+      "passes": 150,
+      "tackles": 10,
+      "fouls": 3,
+      "crosses": 7,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 850
+    },
+    "attributes": {
+      "passing": 78,
+      "shooting": 80,
+      "tackling": 60,
+      "stamina": 85,
+      "acceleration": 88,
+      "control": 85,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 170
+    },
+    "rating": 80,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-12",
+    "team_id": "team-04",
+    "name": "Emily Chebet",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 15,
+      "assists": 7,
+      "shots": 50,
+      "shots_on_target": 35,
+      "passes": 180,
+      "tackles": 12,
+      "fouls": 2,
+      "crosses": 8,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 80,
+      "shooting": 95,
+      "tackling": 65,
+      "stamina": 92,
+      "acceleration": 95,
+      "control": 93,
+      "strength": 80
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 169
+    },
+    "rating": 95,
+    "injuries": [],
+    "awards": ["Player of the Season"],
+    "is_captain": true
+  },
+  {
+    "id": "player-13",
+    "team_id": "team-04",
+    "name": "Esther Akinyi",
+    "image": "images/profile-placeholder.webp",
+    "position": "Defender",
+    "stats": {
+      "appearances": 10,
+      "goals": 2,
+      "assists": 1,
+      "shots": 5,
+      "shots_on_target": 2,
+      "passes": 250,
+      "tackles": 45,
+      "fouls": 5,
+      "crosses": 5,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 880
+    },
+    "attributes": {
+      "passing": 75,
+      "shooting": 50,
+      "tackling": 95,
+      "stamina": 90,
+      "acceleration": 80,
+      "control": 85,
+      "strength": 92
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 175
+    },
+    "rating": 89,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-14",
+    "team_id": "team-04",
+    "name": "Nancy Chepchumba",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 7,
+      "assists": 8,
+      "shots": 30,
+      "shots_on_target": 20,
+      "passes": 300,
+      "tackles": 20,
+      "fouls": 4,
+      "crosses": 15,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 92,
+      "shooting": 85,
+      "tackling": 75,
+      "stamina": 95,
+      "acceleration": 90,
+      "control": 94,
+      "strength": 80
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 165
+    },
+    "rating": 93,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-15",
+    "team_id": "team-04",
+    "name": "Rose Wambui",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 6,
+      "assists": 5,
+      "shots": 25,
+      "shots_on_target": 18,
+      "passes": 170,
+      "tackles": 8,
+      "fouls": 3,
+      "crosses": 10,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 850
+    },
+    "attributes": {
+      "passing": 80,
+      "shooting": 88,
+      "tackling": 50,
+      "stamina": 88,
+      "acceleration": 92,
+      "control": 87,
+      "strength": 78
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 172
+    },
+    "rating": 90,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-16",
+    "team_id": "team-05",
+    "name": "Mark Kibet",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 9,
+      "goals": 2,
+      "assists": 4,
+      "shots": 15,
+      "shots_on_target": 8,
+      "passes": 180,
+      "tackles": 20,
+      "fouls": 5,
+      "crosses": 10,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "minutes_played": 800
+    },
+    "attributes": {
+      "passing": 80,
+      "shooting": 70,
+      "tackling": 75,
+      "stamina": 85,
+      "acceleration": 80,
+      "control": 82,
+      "strength": 78
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 176
+    },
+    "rating": 75,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-17",
+    "team_id": "team-05",
+    "name": "Simon Kiptoo",
+    "image": "images/profile-placeholder.webp",
+    "position": "Defender",
+    "stats": {
+      "appearances": 10,
+      "goals": 0,
+      "assists": 1,
+      "shots": 2,
+      "shots_on_target": 1,
+      "passes": 200,
+      "tackles": 30,
+      "fouls": 8,
+      "crosses": 2,
+      "yellow_cards": 4,
+      "red_cards": 1,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 70,
+      "shooting": 40,
+      "tackling": 88,
+      "stamina": 80,
+      "acceleration": 70,
+      "control": 75,
+      "strength": 85
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 180
+    },
+    "rating": 70,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-18",
+    "team_id": "team-05",
+    "name": "Josephat Karanja",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 10,
+      "assists": 5,
+      "shots": 30,
+      "shots_on_target": 20,
+      "passes": 150,
+      "tackles": 5,
+      "fouls": 3,
+      "crosses": 6,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 880
+    },
+    "attributes": {
+      "passing": 75,
+      "shooting": 85,
+      "tackling": 50,
+      "stamina": 88,
+      "acceleration": 85,
+      "control": 88,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 175
+    },
+    "rating": 80,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-19",
+    "team_id": "team-06",
+    "name": "Brenda Wanjiru",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 2,
+      "shots": 20,
+      "shots_on_target": 10,
+      "passes": 100,
+      "tackles": 8,
+      "fouls": 2,
+      "crosses": 5,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 870
+    },
+    "attributes": {
+      "passing": 70,
+      "shooting": 80,
+      "tackling": 65,
+      "stamina": 85,
+      "acceleration": 85,
+      "control": 80,
+      "strength": 70
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 168
+    },
+    "rating": 75,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-20",
+    "team_id": "team-06",
+    "name": "Faith Adhiambo",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 1,
+      "assists": 4,
+      "shots": 10,
+      "shots_on_target": 5,
+      "passes": 180,
+      "tackles": 25,
+      "fouls": 4,
+      "crosses": 12,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 80,
+      "shooting": 60,
+      "tackling": 85,
+      "stamina": 90,
+      "acceleration": 80,
+      "control": 88,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 165
+    },
+    "rating": 80,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-21",
+    "team_id": "team-06",
+    "name": "Ruth Wangari",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 4,
+      "assists": 1,
+      "shots": 18,
+      "shots_on_target": 8,
+      "passes": 90,
+      "tackles": 5,
+      "fouls": 3,
+      "crosses": 4,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 850
+    },
+    "attributes": {
+      "passing": 65,
+      "shooting": 75,
+      "tackling": 50,
+      "stamina": 80,
+      "acceleration": 88,
+      "control": 75,
+      "strength": 70
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 170
+    },
+    "rating": 70,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-22",
+    "team_id": "team-07",
+    "name": "Joshua Wafula",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 9,
+      "goals": 3,
+      "assists": 1,
+      "shots": 15,
+      "shots_on_target": 6,
+      "passes": 80,
+      "tackles": 5,
+      "fouls": 3,
+      "crosses": 2,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 750
+    },
+    "attributes": {
+      "passing": 60,
+      "shooting": 70,
+      "tackling": 55,
+      "stamina": 75,
+      "acceleration": 80,
+      "control": 70,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 175
+    },
+    "rating": 65,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-23",
+    "team_id": "team-07",
+    "name": "Collins Ochieng",
+    "image": "images/profile-placeholder.webp",
+    "position": "Defender",
+    "stats": {
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1,
+      "shots_on_target": 0,
+      "passes": 150,
+      "tackles": 30,
+      "fouls": 7,
+      "crosses": 1,
+      "yellow_cards": 3,
+      "red_cards": 1,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 65,
+      "shooting": 30,
+      "tackling": 85,
+      "stamina": 80,
+      "acceleration": 70,
+      "control": 70,
+      "strength": 88
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 182
+    },
+    "rating": 68,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-24",
+    "team_id": "team-07",
+    "name": "Moses Wanjala",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 1,
+      "shots": 12,
+      "shots_on_target": 5,
+      "passes": 70,
+      "tackles": 3,
+      "fouls": 2,
+      "crosses": 1,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 800
+    },
+    "attributes": {
+      "passing": 55,
+      "shooting": 68,
+      "tackling": 45,
+      "stamina": 70,
+      "acceleration": 75,
+      "control": 65,
+      "strength": 70
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 178
+    },
+    "rating": 60,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-25",
+    "team_id": "team-08",
+    "name": "Kennedy Barasa",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 6,
+      "shots": 20,
+      "shots_on_target": 15,
+      "passes": 200,
+      "tackles": 20,
+      "fouls": 5,
+      "crosses": 10,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 85,
+      "shooting": 75,
+      "tackling": 70,
+      "stamina": 88,
+      "acceleration": 80,
+      "control": 85,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 177
+    },
+    "rating": 80,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-26",
+    "team_id": "team-08",
+    "name": "Dennis Juma",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 8,
+      "assists": 4,
+      "shots": 25,
+      "shots_on_target": 18,
+      "passes": 120,
+      "tackles": 10,
+      "fouls": 3,
+      "crosses": 5,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 880
+    },
+    "attributes": {
+      "passing": 70,
+      "shooting": 85,
+      "tackling": 60,
+      "stamina": 85,
+      "acceleration": 88,
+      "control": 80,
+      "strength": 80
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 178
+    },
+    "rating": 82,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-27",
+    "team_id": "team-08",
+    "name": "Victor Onyango",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 4,
+      "assists": 2,
+      "shots": 15,
+      "shots_on_target": 10,
+      "passes": 100,
+      "tackles": 5,
+      "fouls": 2,
+      "crosses": 4,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 850
+    },
+    "attributes": {
+      "passing": 65,
+      "shooting": 78,
+      "tackling": 55,
+      "stamina": 80,
+      "acceleration": 82,
+      "control": 78,
+      "strength": 75
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 175
+    },
+    "rating": 75,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-28",
+    "team_id": "team-09",
+    "name": "Kevin Chege",
+    "image": "images/profile-placeholder.webp",
+    "position": "Goalkeeper",
+    "stats": {
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "shots": 0,
+      "shots_on_target": 0,
+      "passes": 40,
+      "tackles": 0,
+      "fouls": 0,
+      "crosses": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "cleansheets": 1,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 50,
+      "shooting": 10,
+      "tackling": 15,
+      "stamina": 70,
+      "acceleration": 65,
+      "control": 75,
+      "strength": 80
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 180
+    },
+    "rating": 60,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-29",
+    "team_id": "team-09",
+    "name": "David Wambua",
+    "image": "images/profile-placeholder.webp",
+    "position": "Defender",
+    "stats": {
+      "appearances": 10,
+      "goals": 0,
+      "assists": 0,
+      "shots": 1,
+      "shots_on_target": 0,
+      "passes": 100,
+      "tackles": 20,
+      "fouls": 5,
+      "crosses": 1,
+      "yellow_cards": 2,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 60,
+      "shooting": 30,
+      "tackling": 80,
+      "stamina": 75,
+      "acceleration": 70,
+      "control": 65,
+      "strength": 85
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 178
+    },
+    "rating": 65,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-30",
+    "team_id": "team-09",
+    "name": "Moses Kamau",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 2,
+      "shots": 10,
+      "shots_on_target": 5,
+      "passes": 80,
+      "tackles": 2,
+      "fouls": 1,
+      "crosses": 2,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 800
+    },
+    "attributes": {
+      "passing": 50,
+      "shooting": 65,
+      "tackling": 40,
+      "stamina": 60,
+      "acceleration": 70,
+      "control": 60,
+      "strength": 65
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 170
+    },
+    "rating": 55,
+    "injuries": [],
+    "awards": []
+  },
+  {
+    "id": "player-31",
+    "team_id": "team-10",
+    "name": "Daniel Masinde",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 20,
+      "assists": 10,
+      "shots": 60,
+      "shots_on_target": 40,
+      "passes": 200,
+      "tackles": 15,
+      "fouls": 4,
+      "crosses": 15,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 890
+    },
+    "attributes": {
+      "passing": 90,
+      "shooting": 95,
+      "tackling": 70,
+      "stamina": 95,
+      "acceleration": 95,
+      "control": 95,
+      "strength": 85
+    },
+    "physical": {
+      "foot": "Both",
+      "height_cm": 178
+    },
+    "rating": 98,
+    "injuries": [],
+    "awards": ["Golden Boot Winner"],
+    "is_captain": true
+  },
+  {
+    "id": "player-32",
+    "team_id": "team-10",
+    "name": "Joel Namachanja",
+    "image": "images/profile-placeholder.webp",
+    "position": "Midfielder",
+    "stats": {
+      "appearances": 10,
+      "goals": 5,
+      "assists": 12,
+      "shots": 25,
+      "shots_on_target": 18,
+      "passes": 300,
+      "tackles": 30,
+      "fouls": 5,
+      "crosses": 20,
+      "yellow_cards": 1,
+      "red_cards": 0,
+      "minutes_played": 900
+    },
+    "attributes": {
+      "passing": 98,
+      "shooting": 80,
+      "tackling": 85,
+      "stamina": 98,
+      "acceleration": 90,
+      "control": 96,
+      "strength": 88
+    },
+    "physical": {
+      "foot": "Right",
+      "height_cm": 175
+    },
+    "rating": 97,
+    "injuries": [],
+    "awards": ["Most Valuable Player"]
+  },
+  {
+    "id": "player-33",
+    "team_id": "team-10",
+    "name": "Michael Mwangi",
+    "image": "images/profile-placeholder.webp",
+    "position": "Forward",
+    "stats": {
+      "appearances": 10,
+      "goals": 10,
+      "assists": 5,
+      "shots": 35,
+      "shots_on_target": 25,
+      "passes": 150,
+      "tackles": 8,
+      "fouls": 3,
+      "crosses": 10,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "minutes_played": 870
+    },
+    "attributes": {
+      "passing": 75,
+      "shooting": 90,
+      "tackling": 65,
+      "stamina": 92,
+      "acceleration": 92,
+      "control": 88,
+      "strength": 80
+    },
+    "physical": {
+      "foot": "Left",
+      "height_cm": 179
+    },
+    "rating": 90,
+    "injuries": [],
+    "awards": []
+  }
+]

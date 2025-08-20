@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Annual Sports Gala",
+    "date": "2025-12-25",
+    "day": "25",
+    "month": "Dec",
+    "location": "Bungoma Sports Ground",
+    "details": "Join us for our end-of-year sports gala to celebrate our teams and players.",
+    "type": "Sports"
+  },
+  {
+    "id": 2,
+    "name": "Youth Mentorship Workshop",
+    "date": "2026-01-10",
+    "day": "10",
+    "month": "Jan",
+    "location": "Bungoma Community Hall",
+    "details": "A workshop focused on career guidance and personal development for young people.",
+    "type": "Education"
+  },
+  {
+    "id": 3,
+    "name": "Clean-Up Day Bungoma",
+    "date": "2026-01-20",
+    "day": "20",
+    "month": "Jan",
+    "location": "Webuye Town Center",
+    "details": "A community-wide clean-up initiative in partnership with Green Earth Bungoma.",
+    "type": "Community"
+  },
+  {
+    "id": 4,
+    "name": "Local Business Forum",
+    "date": "2026-02-15",
+    "day": "15",
+    "month": "Feb",
+    "location": "Bungoma Business Hub",
+    "details": "A networking event for local entrepreneurs and small business owners.",
+    "type": "Business"
+  },
+  {
+    "id": 5,
+    "name": "Women's Empowerment Seminar",
+    "date": "2026-03-08",
+    "day": "08",
+    "month": "Mar",
+    "location": "Bungoma County Assembly",
+    "details": "Celebrating International Women's Day with a seminar on leadership and empowerment.",
+    "type": "Community"
+  },
+  {
+    "id": 6,
+    "name": "Football Tournament Finals",
+    "date": "2026-04-12",
+    "day": "12",
+    "month": "Apr",
+    "location": "Bungoma County Stadium",
+    "details": "The finals of our regional football tournament, showcasing the best local talent.",
+    "type": "Sports"
+  }
+]

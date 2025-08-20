@@ -1,0 +1,232 @@
+[
+  {
+    "id": 1,
+    "name": "Bungoma County Sports Association",
+    "logo": "images/placeholder.webp",
+    "type": "Games & Sports",
+    "ratings": 5,
+    "membership_level": "Gold",
+    "staff": 10,
+    "reviews": [
+      {
+        "review_author": "John Odhiambo",
+        "date": "2025-07-15",
+        "rating": 5,
+        "relationship": "Coach"
+      },
+      {
+        "review_author": "Alex Malunda",
+        "date": "2025-07-28",
+        "rating": 5,
+        "relationship": "Generational Ventures Foundation Member"
+      }
+    ],
+    "awards": ["Best Youth Club Partner 2024"],
+    "popularity": 4500,
+    "year_founded": 2018
+  },
+  {
+    "id": 2,
+    "name": "Kibabii CBO",
+    "logo": "images/placeholder.webp",
+    "type": "Child/Needy Support",
+    "ratings": 4,
+    "membership_level": "Silver",
+    "staff": 5,
+    "reviews": [
+      {
+        "review_author": "Jane Wangari",
+        "date": "2025-06-20",
+        "rating": 4,
+        "relationship": "Community Member"
+      },
+      {
+        "review_author": "Faith Akoth",
+        "date": "2025-07-01",
+        "rating": 4,
+        "relationship": "Benefactor"
+      }
+    ],
+    "awards": ["Community Impact Award"],
+    "popularity": 2100,
+    "year_founded": 2015
+  },
+  {
+    "id": 3,
+    "name": "Future Scholars Foundation",
+    "logo": "images/placeholder.webp",
+    "type": "Scholarships",
+    "ratings": 5,
+    "membership_level": "Gold",
+    "staff": 8,
+    "reviews": [
+      {
+        "review_author": "David Muriuki",
+        "date": "2025-07-10",
+        "rating": 5,
+        "relationship": "Partner"
+      },
+      {
+        "review_author": "Mercy Anyango",
+        "date": "2025-07-25",
+        "rating": 5,
+        "relationship": "Generational Ventures Foundation Member"
+      }
+    ],
+    "awards": ["Education Excellence 2023"],
+    "popularity": 5200,
+    "year_founded": 2019
+  },
+  {
+    "id": 4,
+    "name": "Rural Development Alliance",
+    "logo": "images/placeholder.webp",
+    "type": "CBO",
+    "ratings": 3,
+    "membership_level": "Bronze",
+    "staff": 6,
+    "reviews": [
+      {
+        "review_author": "Samuel Wafula",
+        "date": "2025-05-18",
+        "rating": 3,
+        "relationship": "Community Member"
+      }
+    ],
+    "awards": [],
+    "popularity": 1800,
+    "year_founded": 2021
+  },
+  {
+    "id": 5,
+    "name": "Green Earth Bungoma",
+    "logo": "images/placeholder.webp",
+    "type": "Environment Conservation",
+    "ratings": 4,
+    "membership_level": "Silver",
+    "staff": 12,
+    "reviews": [
+      {
+        "review_author": "Evelyn Akinyi",
+        "date": "2025-07-05",
+        "rating": 4,
+        "relationship": "Partner"
+      },
+      {
+        "review_author": "Mark Kibet",
+        "date": "2025-07-12",
+        "rating": 4,
+        "relationship": "Benefactor"
+      }
+    ],
+    "awards": ["Eco-Leader Award 2022"],
+    "popularity": 3400,
+    "year_founded": 2017
+  },
+  {
+    "id": 6,
+    "name": "Women in Leadership Bungoma",
+    "logo": "images/placeholder.webp",
+    "type": "Empowering Women Leadership",
+    "ratings": 5,
+    "membership_level": "Gold",
+    "staff": 7,
+    "reviews": [
+      {
+        "review_author": "Sarah Adongo",
+        "date": "2025-07-22",
+        "rating": 5,
+        "relationship": "Generational Ventures Foundation Member"
+      }
+    ],
+    "awards": ["Gender Equality Champion"],
+    "popularity": 4800,
+    "year_founded": 2020
+  },
+  {
+    "id": 7,
+    "name": "Bungoma Business Hub",
+    "logo": "images/placeholder.webp",
+    "type": "Empowering Businesses",
+    "ratings": 4,
+    "membership_level": "Silver",
+    "staff": 9,
+    "reviews": [
+      {
+        "review_author": "Peter Omondi",
+        "date": "2025-06-28",
+        "rating": 4,
+        "relationship": "Partner"
+      }
+    ],
+    "awards": ["Business Partner of the Year"],
+    "popularity": 3900,
+    "year_founded": 2016
+  },
+  {
+    "id": 8,
+    "name": "St. Paul's High School",
+    "logo": "images/placeholder.webp",
+    "type": "Supporting Schools",
+    "ratings": 5,
+    "membership_level": "Gold",
+    "staff": 50,
+    "reviews": [
+      {
+        "review_author": "Ann Wanjiku",
+        "date": "2025-07-18",
+        "rating": 5,
+        "relationship": "Alumni"
+      },
+      {
+        "review_author": "Stephen Macharia",
+        "date": "2025-07-29",
+        "rating": 5,
+        "relationship": "Parent"
+      }
+    ],
+    "awards": ["Academic Partner 2024"],
+    "popularity": 6500,
+    "year_founded": 1995
+  },
+  {
+    "id": 9,
+    "name": "Cheptais Water Project",
+    "logo": "images/placeholder.webp",
+    "type": "Community Development",
+    "ratings": 3,
+    "membership_level": "Bronze",
+    "staff": 4,
+    "reviews": [
+      {
+        "review_author": "Florence Achieng",
+        "date": "2025-05-15",
+        "rating": 3,
+        "relationship": "Community Member"
+      }
+    ],
+    "awards": [],
+    "popularity": 1900,
+    "year_founded": 2022
+  },
+  {
+    "id": 10,
+    "name": "Bumula Farmers' Cooperative",
+    "logo": "images/placeholder.webp",
+    "type": "CBO",
+    "ratings": 3,
+    "membership_level": "Bronze",
+    "staff": 15,
+    "reviews": [
+      {
+        "review_author": "Joseph Okello",
+        "date": "2025-04-30",
+        "rating": 3,
+        "relationship": "Farmer"
+      }
+    ],
+    "awards": [],
+    "popularity": 2500,
+    "year_founded": 2014
+  }
+]

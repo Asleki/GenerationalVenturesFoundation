@@ -1,0 +1,3322 @@
+/* ========================================
+ * 1. Global & Reset Styles
+ * ========================================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    /* REMOVED: overflow-x: hidden; - This was cutting off content. It's better to fix the element causing the overflow. */
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ========================================
+ * 2. Header and Navigation
+ * ========================================*/
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px var(--box-shadow-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-color);
+}
+
+.logo {
+    height: 70px;
+}
+
+.site-title {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.nav-list {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-list a {
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.nav-list a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-list a:hover::after,
+.nav-list a.active::after {
+    width: 100%;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--surface-color);
+    box-shadow: 0 4px 8px var(--box-shadow-color);
+    padding: 0.5rem 0;
+    min-width: 200px;
+    z-index: 1;
+    border-radius: 5px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    padding: 0.5rem 1rem;
+    display: block;
+    color: var(--text-color);
+}
+
+.dropdown-content a:hover {
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-input {
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 0.5rem 1rem;
+    padding-right: 2.5rem;
+    background-color: var(--input-background);
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.search-icon {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+.donate-btn {
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+    padding: 0.7rem 1.5rem;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.donate-btn:hover {
+    background-color: var(--primary-hover-color);
+}
+
+/* Mode toggle icons */
+.light-icon,
+.dark-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.dark-icon {
+    display: none; /* Hide the moon icon by default */
+}
+
+body.dark-mode .light-icon {
+    display: none; /* Hide the sun icon when in dark mode */
+}
+
+body.dark-mode .dark-icon {
+    display: inline-block; /* Show the moon icon when in dark mode */
+}
+
+/* Hamburger menu button for mobile */
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: none;
+}
+
+.menu-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: var(--text-color);
+    transition: all 0.3s ease-in-out;
+}
+/* ========================================
+ * 3. Main Sections
+ * ========================================*/
+main {
+    padding: 0 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero-slider {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: auto; /* Changed from min-height to allow flexibility */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.hero-slide {
+    min-width: 100%;
+    flex-shrink: 0;
+    position: relative;
+    height: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-slide.active {
+    display: flex;
+}
+
+.hero-slide::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.hero-slide img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.hero-content p {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    margin-bottom: 2rem;
+}
+
+.hero-cta-btn {
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.hero-cta-btn:hover {
+    background-color: var(--primary-hover-color);
+}
+
+.hero-controls {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+}
+
+.hero-dots {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.hero-dot {
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.hero-dot.active {
+    background-color: white;
+}
+.explore-foundation h2,
+.featured-members h2,
+.why-gvf h2,
+.dynamic-content h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--heading-color);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    text-align: center;
+}
+
+.card {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px var(--box-shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px var(--box-shadow-color);
+}
+
+.card i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.dynamic-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.news-carousel-container {
+    flex: 2;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.news-carousel-inner {
+    display: flex;
+    gap: 1rem;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    width: 100%;
+}
+
+.news-item {
+    min-width: 100%;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px var(--box-shadow-color);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+}
+
+.news-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-content h4 {
+    margin-bottom: 0.5rem;
+    color: var(--heading-color);
+}
+
+.news-content p {
+    flex-grow: 1;
+    margin-bottom: 0.5rem;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    max-height: 4.8em;
+    text-overflow: ellipsis;
+}
+
+.read-more-btn {
+    display: inline-block;
+    margin-top: auto;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-align: right;
+    align-self: flex-end;
+}
+
+.carousel-pagination {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--border-color);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-dot.active {
+    background-color: var(--primary-color);
+}
+
+.weather-widget-container {
+    flex: 1;
+    min-width: 300px;
+}
+
+.weather-widget {
+    background-color: var(--surface-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px var(--box-shadow-color);
+}
+
+.weather-forecast-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    text-align: center;
+}
+
+.forecast-day {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.today-card {
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+}
+
+.today-card .weather-temp,
+.today-card .weather-desc,
+.today-card .weather-icon {
+    color: white;
+}
+
+.featured-members .partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.partner-card {
+    background-color: var(--surface-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px var(--box-shadow-color);
+}
+
+.partner-card .card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.partner-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.partner-card h4 {
+    margin: 0;
+    color: var(--heading-color);
+}
+
+.ratings i {
+    color: gold;
+}
+
+.why-gvf .why-gvf-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.why-gvf .why-gvf-card {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px var(--box-shadow-color);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-gvf .why-gvf-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px var(--box-shadow-color);
+}
+
+.why-gvf .why-gvf-card i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+/* ======================== */
+/* DONATION PAGE STYLES */
+/* ======================== */
+.donation-form-section {
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; /* Ensures padding doesn't affect total width */
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.form-group select:disabled {
+    background-color: #f1f1f1;
+    cursor: not-allowed;
+}
+
+.cta-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
+
+#thank-you-message {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    margin-top: 20px;
+}
+
+/* ======================== */
+/* TEAMS PAGE STYLES */
+/* ======================== */
+.subheader-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--secondary-color);
+    border-bottom: 2px solid var(--border-color);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.subheader-container .filter-controls,
+.subheader-container .search-bar-teams-page {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.subheader-container label {
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.subheader-container select,
+.subheader-container input {
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--background-color-light);
+    color: var(--text-color);
+}
+
+.subheader-container .search-bar-teams-page {
+    position: relative;
+}
+
+.subheader-container .search-bar-teams-page input {
+    width: 200px;
+}
+
+.suggestions-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-top: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 10;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.suggestions-list li {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid var(--border-color-light);
+}
+
+.suggestions-list li:hover {
+    background-color: var(--secondary-color);
+}
+
+.teams-grid-view {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.teams-list-view {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.team-card {
+    background-color: var(--card-background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.teams-list-view .team-card {
+    flex-direction: row;
+    text-align: left;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1rem;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.team-card-image {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    object-fit: contain;
+    padding: 1rem;
+}
+
+.teams-list-view .team-card-image {
+    width: 80px;
+    height: 80px;
+    max-width: none;
+}
+
+.team-card-content {
+    padding: 1.5rem;
+    width: 100%;
+}
+
+.teams-list-view .team-card-content {
+    padding: 0;
+}
+
+.team-card h3 {
+    margin: 0 0 0.5rem;
+    color: var(--primary-color);
+}
+
+.team-card p {
+    margin: 0.5rem 0;
+    color: var(--text-color-light);
+}
+
+.team-rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.5rem;
+    color: #ffc107; /* Gold color for stars */
+}
+
+.teams-list-view .team-rating {
+    justify-content: flex-start;
+}
+
+.team-rating .fa-star,
+.team-rating .far.fa-star {
+    font-size: 1rem;
+    margin-right: 2px;
+}
+
+.team-rating .far.fa-star {
+    color: #ccc; /* Lighter color for empty stars */
+}
+
+.view-team-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background-color 0.3s;
+}
+
+.teams-list-view .view-team-btn {
+    margin-left: auto;
+}
+
+.view-team-btn:hover {
+    background-color: var(--primary-hover-color);
+}
+
+.load-more-container {
+    text-align: center;
+    padding: 2rem;
+}
+
+/* ======================== */
+/* TEAM DETAIL PAGE STYLES */
+/* ======================== */
+#team-detail-container {
+    padding: 2rem;
+}
+
+.team-profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.team-profile-header img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.team-profile-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.team-profile-header .team-rating {
+    margin-top: 0;
+}
+
+.team-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.detail-card {
+    background-color: var(--card-background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.detail-card h3 {
+    margin-top: 0;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.detail-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.detail-card li {
+    margin-bottom: 0.5rem;
+    color: var(--text-color-light);
+}
+
+.detail-card li strong {
+    color: var(--text-color);
+}
+
+.team-stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.team-stats-table th,
+.team-stats-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.team-stats-table th {
+    background-color: var(--secondary-color);
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.team-stats-table tr:hover {
+    background-color: var(--background-color-light);
+}
+
+.loading-state, .not-found-state {
+    text-align: center;
+    padding: 5rem;
+    font-size: 1.5rem;
+    color: var(--text-color-light);
+}
+
+@media (min-width: 768px) {
+    .team-profile-header {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+}
+/* Styling for the Fixtures section on the team detail page */
+.team-fixtures-section {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+.team-fixtures-section h3 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.fixtures-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+}
+
+.fixtures-table thead {
+    background-color: var(--secondary-background-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.fixtures-table th, .fixtures-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.fixtures-table th {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.fixtures-table tbody tr:hover {
+    background-color: var(--highlight-color);
+}
+
+/* Responsive adjustments for the table */
+@media (max-width: 768px) {
+    .fixtures-table, .fixtures-table thead, .fixtures-table tbody, .fixtures-table th, .fixtures-table td, .fixtures-table tr {
+        display: block;
+    }
+
+    .fixtures-table thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    .fixtures-table tr {
+        border: 1px solid var(--border-color);
+        margin-bottom: 1.5rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .fixtures-table td {
+        border: none;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .fixtures-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 1rem;
+        width: 45%;
+        text-align: left;
+        font-weight: bold;
+        color: var(--secondary-color);
+    }
+
+    /* Add data-label attributes to your HTML <td> elements for this to work */
+    /* Example: <td data-label="Date">...</td> */
+}
+
+/* Loading and empty state messages */
+.loading-fixtures, .no-fixtures {
+    text-align: center;
+    color: var(--tertiary-color);
+    padding: 1rem;
+    font-style: italic;
+}
+
+.hidden {
+    display: none !important;
+}
+/* General styling for the fixtures page */
+.fixtures-section {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+
+.fixtures-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+/* Styling for the fixtures table */
+.fixtures-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+    table-layout: fixed;
+}
+
+.fixtures-table thead {
+    background-color: var(--secondary-background-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.fixtures-table th, .fixtures-table td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    word-wrap: break-word; /* Prevents long names from breaking layout */
+}
+
+.fixtures-table th {
+    color: var(--text-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.fixtures-table tbody tr:hover {
+    background-color: var(--highlight-color);
+}
+
+.fixtures-table a {
+    color: var(--link-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.fixtures-table a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive adjustments for the table */
+@media (max-width: 768px) {
+    .fixtures-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .fixtures-table thead, .fixtures-table tbody, .fixtures-table tr {
+        display: inline-block;
+    }
+
+    .fixtures-table tbody tr {
+        border-bottom: 1px solid var(--border-color);
+        margin-right: 1.5rem;
+    }
+
+    .fixtures-table th, .fixtures-table td {
+        display: block;
+        border: none;
+        text-align: left;
+    }
+}
+/* ======================== */
+/* LEAGUE TABLES PAGE STYLES */
+/* ======================== */
+.tables-container {
+    display: grid;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+@media (min-width: 992px) {
+    .tables-container {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.league-table-section, .top-scorers-section {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.league-table-section h2, .top-scorers-section h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+/* League Table Styling */
+.league-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.league-table thead {
+    background-color: var(--secondary-background-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.league-table th, .league-table td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.league-table th {
+    color: var(--text-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.league-table tbody tr:hover {
+    background-color: var(--highlight-color);
+}
+
+.league-table a {
+    color: var(--link-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.league-table a:hover {
+    text-decoration: underline;
+}
+
+/* Top Scorers Section Styling */
+.top-scorers-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.top-scorer-card {
+    display: flex;
+    align-items: center;
+    background-color: var(--secondary-background-color);
+    border-radius: 8px;
+    padding: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.top-scorer-card:hover {
+    transform: translateY(-3px);
+}
+
+.top-scorer-card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 1rem;
+    border: 2px solid var(--primary-color);
+}
+
+.scorer-info h4 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+
+.scorer-team {
+    margin: 0;
+    color: var(--text-color-light);
+    font-size: 0.9rem;
+}
+
+.scorer-goals {
+    margin: 0.5rem 0 0;
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .tables-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ======================== */
+/* PLAYERS PAGE STYLES */
+/* ======================== */
+.players-container {
+    padding: 2rem;
+}
+
+.players-container h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 2.2rem;
+}
+
+/* Filter and search controls */
+.filter-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.search-box {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    padding-right: 2.5rem;
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    font-size: 1rem;
+    background-color: var(--secondary-background-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(var(--primary-rgb), 0.5);
+    outline: none;
+}
+
+.search-box .fa-search {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-color-light);
+}
+
+.filter-dropdowns {
+    display: flex;
+    gap: 1rem;
+}
+
+.filter-dropdowns select {
+    padding: 0.8rem 1rem;
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    background-color: var(--secondary-background-color);
+    color: var(--text-color);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-dropdowns select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(var(--primary-rgb), 0.5);
+    outline: none;
+}
+
+/* Player cards grid */
+.player-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    /* Center the grid and constrain its width to prevent stretching */
+    justify-content: center;
+}
+
+.player-card {
+    background-color: var(--card-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Ensure the card maintains its size and doesn't grow */
+    width: 100%;
+    max-width: 300px;
+    justify-self: center;
+}
+
+.player-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.player-image-container {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+.player-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.player-info {
+    padding: 1rem;
+}
+
+.player-info h4 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+}
+
+.player-team, .player-position {
+    margin: 0.25rem 0;
+    color: var(--text-color-light);
+    font-size: 0.9rem;
+}
+
+.player-stats {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+.player-stats strong {
+    color: var(--primary-color);
+}
+
+.player-rating-circle {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1rem;
+    border: 2px solid var(--white);
+}
+
+.card-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.no-results {
+    text-align: center;
+    color: var(--text-color-light);
+    font-style: italic;
+    margin-top: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .filter-controls {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .filter-dropdowns {
+        width: 100%;
+        justify-content: center;
+    }
+    .filter-dropdowns select {
+        flex: 1;
+        max-width: 150px;
+    }
+}
+/* ======================== */
+/* PLAYER DETAIL PAGE STYLES */
+/* ======================== */
+.player-detail-container {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--secondary-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+    color: var(--text-color);
+}
+
+.player-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.player-image-full-container {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 1rem;
+    border: 4px solid var(--primary-color);
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.player-image-full {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.player-header h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.player-header p {
+    font-size: 1.2rem;
+    color: var(--text-color-light);
+    margin: 0.5rem 0 0;
+}
+
+.player-header .is-captain {
+    color: var(--accent-color);
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.player-rating-large {
+    background-color: var(--primary-color);
+    color: var(--white);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    border: 3px solid var(--white);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 1rem;
+}
+
+.player-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.stats-section, .attributes-section, .physical-section, .awards-section {
+    background-color: var(--card-background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow-inset);
+}
+
+.stats-section h3, .attributes-section h3, .physical-section h3, .awards-section h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.stats-section ul, .attributes-section ul, .physical-section ul, .awards-section ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.stats-section li, .attributes-section li, .physical-section li, .awards-section li {
+    background-color: var(--secondary-background-color);
+    padding: 0.75rem;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: var(--box-shadow-small);
+}
+
+.stats-section li strong, .attributes-section li strong, .physical-section li strong, .awards-section li strong {
+    display: block;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    margin-bottom: 0.25rem;
+}
+
+.awards-section ul {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+
+.awards-section li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.awards-section li i {
+    color: var(--accent-color);
+}
+
+.injury-alert {
+    background-color: rgba(255, 0, 0, 0.1);
+    color: #ff3333;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    /* The display property is now handled by JavaScript when it's rendered */
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .player-header {
+        flex-direction: row;
+        gap: 2rem;
+        text-align: left;
+    }
+    .player-detail-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .stats-section, .attributes-section, .physical-section {
+        grid-column: span 1;
+    }
+    .awards-section {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ======================== */
+/* ABOUT US PAGE STYLES */
+/* ======================== */
+.about-content {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: var(--secondary-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+    color: var(--text-color);
+}
+
+.about-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.about-intro h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.about-intro p {
+    font-size: 1.2rem;
+    color: var(--text-color-light);
+    line-height: 1.6;
+}
+
+.projects-section, .partners-section {
+    margin-bottom: 3rem;
+}
+
+.projects-section h2, .partners-section h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-category h3 {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.project-item, .partner-item {
+    background-color: var(--card-background-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow-small);
+    margin-bottom: 1rem;
+}
+
+.project-item h4, .partner-item h4 {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.project-item p, .partner-item p {
+    color: var(--text-color-light);
+    margin: 0.5rem 0;
+}
+
+.partners-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.view-all-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.view-all-link:hover {
+    color: var(--accent-color);
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .about-intro p {
+        max-width: 80%;
+        margin: 0 auto 1.5rem;
+    }
+}
+/* ======================== */
+/* ABOUT US PAGE ENHANCEMENTS */
+/* ======================== */
+.about-hero-section {
+    position: relative;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 3rem;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* This CSS ensures the hero image fills its container and doesn't overflow */
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 80%;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+}
+
+.mission-vision-section {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.mission-vision-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.mv-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.mv-card {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-small);
+    text-align: center;
+}
+/* This CSS correctly styles the mission and vision icons */
+.mv-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    border: 3px solid var(--primary-color);
+}
+
+.mv-card h3 {
+    color: var(--accent-color);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-section {
+    background-color: var(--primary-color-faded);
+    border-radius: 12px;
+    padding: 3rem;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 3rem;
+}
+
+.cta-content h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-btn:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Responsive adjustments for desktop */
+@media (min-width: 768px) {
+    .mv-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* ======================== */
+/* TEAM SECTION & TEAM MEMBER DETAILS PAGE STYLES */
+/* ======================== */
+.team-section {
+    margin-bottom: 3rem;
+}
+
+.team-section h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.team-member-card {
+    background-color: var(--card-background-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-small);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.team-member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.member-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.team-member-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.member-role {
+    font-size: 1rem;
+    color: var(--text-color-light);
+    margin-bottom: 0.5rem;
+}
+
+.member-rating .fa-star {
+    color: var(--text-color-light);
+    font-size: 1.2rem;
+}
+
+.member-rating .fa-star.checked {
+    color: var(--accent-color);
+}
+
+.member-review {
+    font-style: italic;
+    color: var(--text-color-light);
+    margin-top: 1rem;
+}
+
+/* Team Member Details Page */
+.member-detail-container {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--secondary-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+}
+
+.member-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.member-image-full {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--primary-color);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 1rem;
+}
+
+.member-info-main h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.member-info-main .member-role {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.member-rating-large .fa-star {
+    font-size: 1.5rem;
+}
+
+.member-social-links a {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin: 0 0.5rem;
+    transition: color 0.2s ease;
+}
+
+.member-social-links a:hover {
+    color: var(--accent-color);
+}
+
+.member-bio-section h3, .member-review-section h3 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.member-review-section {
+    margin-top: 2rem;
+}
+
+.review-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--text-color-light);
+}
+
+.review-meta {
+    text-align: right;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .member-header {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+}
+
+/* ======================== */
+/* CONTACT PAGE STYLES */
+/* ======================== */
+.contact-section {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: var(--secondary-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.contact-info-container, .contact-form-container {
+    padding: 1.5rem;
+    background-color: var(--card-background-color);
+    border-radius: 8px;
+    box-shadow: var(--box-shadow-small);
+}
+
+.contact-info-container h2, .contact-form-container h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    min-width: 30px;
+    text-align: center;
+}
+
+.social-links-contact {
+    margin-top: 1.5rem;
+}
+
+.social-links-contact a {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: color 0.3s ease;
+}
+
+.social-links-contact a:hover {
+    color: var(--accent-color);
+}
+
+.contact-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--input-background-color);
+    color: var(--text-color);
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(var(--primary-color-rgb), 0.5);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.map-container {
+    margin-top: 3rem;
+    background-color: var(--card-background-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-small);
+}
+
+.map-container h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.map-container iframe {
+    border-radius: 8px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr 1.5fr;
+    }
+}
+
+/* ======================== */
+/* DEVELOPER PAGE STYLES */
+/* ======================== */
+.developer-hero {
+    position: relative;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+.developer-hero .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.developer-hero-content {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+}
+
+.developer-hero-content h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.developer-hero-content p {
+    font-size: 1.2rem;
+    margin: 0.5rem 0 0;
+}
+
+.profile-container, .developer-container {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: var(--secondary-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+    color: var(--text-color);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 2rem;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--primary-color);
+    box-shadow: var(--box-shadow-small);
+    margin-bottom: 1rem;
+}
+
+.profile-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.profile-header p {
+    font-size: 1.2rem;
+    color: var(--text-color-light);
+    margin: 0.5rem 0 1rem;
+}
+
+.social-links a {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin: 0 0.5rem;
+    transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin: 2rem 0 1.5rem;
+}
+
+.content-block {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card {
+    background-color: var(--card-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-small);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-card-info {
+    padding: 1.5rem;
+}
+
+.project-card h4 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.project-card p {
+    font-size: 1rem;
+    color: var(--text-color-light);
+    margin-bottom: 1rem;
+}
+
+.view-details {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+}
+
+.project-card:hover .view-details {
+    color: var(--accent-color);
+    transform: translateX(5px);
+}
+
+.view-all-btn {
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 1rem;
+    display: inline-block;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.view-all-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.dev-section {
+    margin-top: 3rem;
+}
+
+.dev-section h3 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    margin-bottom: 1rem;
+}
+
+.contact-list a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.contact-list a:hover {
+    color: var(--accent-color);
+    transform: translateX(5px);
+}
+
+/* Project Details Page Styles */
+.project-detail-content {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+}
+
+.project-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.project-image-full {
+    width: 50%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+    margin-bottom: 1.5rem;
+}
+
+.project-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.project-meta {
+    font-size: 1.1rem;
+    color: var(--text-color-light);
+    margin-bottom: 1rem;
+}
+
+.project-meta p {
+    margin: 0.25rem 0;
+}
+
+.skill-tag {
+    display: inline-block;
+    background-color: var(--primary-color-faded);
+    color: var(--primary-color);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin: 0.2rem;
+}
+
+.github-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.github-link:hover {
+    color: var(--accent-color);
+}
+
+.github-link .fa-brands {
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+}
+
+.project-description-block, .project-features-block {
+    margin-top: 2rem;
+}
+
+.project-features-block h2 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.project-features-block ul {
+    list-style: none;
+    padding: 0;
+}
+
+.project-features-block li {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+}
+
+.project-features-block .fa-check-circle {
+    color: var(--accent-color);
+    margin-right: 0.5rem;
+}
+
+/* ================================== */
+/* ========= Privacy & FAQs ========= */
+/* ================================== */
+
+/* General content container for both pages */
+.content-container {
+    padding: 2rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.content-container h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+}
+
+.content-container h3 {
+    color: var(--secondary-color);
+    margin-top: 2rem;
+    font-size: 1.5rem;
+}
+
+.content-container ul {
+    margin: 1rem 0;
+    padding-left: 20px;
+}
+
+.content-container p, .content-container li {
+    color: var(--text-color);
+}
+
+/* FAQs Accordion Styling */
+.faq-accordion {
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+.faq-item {
+    border: 1px solid var(--border-color);
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.faq-question {
+    background-color: var(--primary-color-light);
+    color: var(--text-color-dark);
+    padding: 1.2rem 1.5rem;
+    width: 100%;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.3s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-question::after {
+    content: '\002B'; /* Plus sign */
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-left: 1rem;
+    color: var(--secondary-color);
+    transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-question::after {
+    content: '\2212'; /* Minus sign */
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    padding: 0 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    background-color: var(--background-color-card);
+    transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+}
+
+.faq-answer p {
+    padding: 1rem 0;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px; /* A large value to accommodate all content */
+    padding: 0.9rem;
+}
+/* ======================== */
+/* DIRECTORY STYLES (UPDATED) */
+/* ======================== */
+.member-card {
+    background-color: var(--card-background-color);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    text-align: center;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none; /* Make card look like a link */
+    color: inherit;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* New CSS rule to standardize the height of images inside the member card */
+.member-card img {
+    max-height: 100px; /* Set a consistent height for the logos */
+    width: auto; /* Preserve the aspect ratio */
+    margin-bottom: 1rem; /* Add some space between the logo and the text */
+}
+
+.member-rating-stars .fas {
+    color: gold;
+    margin: 0 1px;
+}
+
+.member-rating-stars .far {
+    color: #ccc;
+    margin: 0 1px;
+}
+
+.membership-level.gold { color: gold; font-weight: bold; }
+.membership-level.silver { color: silver; font-weight: bold; }
+.membership-level.bronze { color: #cd7f32; font-weight: bold; }
+.membership-level.platinum { color: #e5e4e2; font-weight: bold; }
+
+/* ======================== */
+/* DIRECTORY DETAIL PAGE STYLES */
+/* ======================== */
+.directory-detail-container {
+    padding: 2rem;
+}
+
+.member-detail-section {
+    background-color: var(--card-background-color);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+.member-detail-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.member-detail-logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: contain;
+    border: 3px solid var(--primary-color);
+    padding: 5px;
+}
+
+.member-header-info h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.member-header-info .member-type {
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+    color: var(--text-color-light);
+}
+
+.member-detail-sections {
+    display: grid;
+    gap: 2rem;
+}
+
+.detail-block {
+    padding: 1.5rem;
+    background-color: var(--secondary-background-color);
+    border-radius: 8px;
+}
+
+.detail-block h3 {
+    margin-top: 0;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Member cards grid */
+.member-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+
+/* Popularity Bar */
+.popularity-bar {
+    background-color: var(--border-color);
+    border-radius: 15px;
+    height: 15px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.popularity-fill {
+    background-image: linear-gradient(to right, #007BFF, #28A745);
+    height: 100%;
+    border-radius: 15px;
+    transition: width 1s ease-in-out;
+}
+
+.popularity-text {
+    text-align: right;
+    margin-top: 0.5rem;
+    color: var(--text-color);
+}
+
+/* Reviews */
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.review-item {
+    background-color: var(--card-background-color);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.review-author {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.review-relationship {
+    color: var(--text-color-light);
+    font-style: italic;
+}
+
+.review-rating .fas {
+    color: gold;
+}
+
+.review-rating .far {
+    color: #ccc;
+}
+
+.review-date {
+    font-size: 0.8rem;
+    color: var(--text-color-light);
+    text-align: right;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .member-detail-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}/* ======================== */
+/* PROJECTS PAGE STYLES */
+/* ======================== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.project-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-details {
+    padding: 1.5rem;
+}
+
+.project-details h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.project-status {
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 0.5rem;
+}
+
+.status-ongoing {
+    color: #28a745; /* Green */
+}
+
+.status-ended {
+    color: #dc3545; /* Red */
+}
+
+.status-upcoming {
+    color: #ffc107; /* Yellow */
+}
+
+.members-involved h4 {
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: #555;
+}
+
+.members-involved ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.members-involved li {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 0.25rem;
+}
+/* ======================== */
+/* EVENTS PAGE STYLES */
+/* ======================== */
+
+.events-container {
+    padding: 2rem;
+}
+
+.events-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.view-toggle {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.view-toggle button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.view-toggle button:hover {
+    background-color: var(--secondary-color);
+}
+
+.view-toggle button.active {
+    background-color: var(--secondary-color);
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.event-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.2s ease-in-out;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-card h3 {
+    margin-top: 0;
+    color: var(--primary-color-dark);
+}
+
+.event-type {
+    font-weight: bold;
+    color: var(--secondary-color);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.event-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.event-info i {
+    color: var(--accent-color);
+}
+
+.event-details {
+    line-height: 1.6;
+    color: #444;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Calendar-specific styling */
+#calendar-view {
+    padding: 1.5rem;
+}
+
+.vanilla-calendar {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* New styles for the calendar headers and arrows */
+.vanilla-calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.vanilla-calendar-arrow {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.vanilla-calendar-arrow:hover {
+    color: var(--primary-color);
+}
+
+.vanilla-calendar-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color-dark);
+}
+
+/* ========================================
+ * 4. Footer
+ * ========================================*/
+.main-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 3rem 2rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #444;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section a {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: var(--primary-color);
+}
+
+.contact-info p {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.social-links a {
+    margin-right: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    line-height: 1.8;
+}
+/* ========================================
+ * 5. Media Queries for Responsiveness
+ * ========================================*/
+@media (max-width: 992px) {
+    /* Corrected header and navigation layout */
+    .main-header {
+        flex-wrap: wrap; 
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem;
+    }
+
+    .logo-link {
+        order: 1;
+        flex-grow: 1;
+    }
+
+    .header-actions {
+        order: 2;
+        gap: 0.5rem;
+    }
+
+    .menu-toggle {
+        order: 3;
+        display: block;
+    }
+
+    /* Corrected mobile menu behavior */
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: var(--surface-color);
+        box-shadow: 0 4px 8px var(--box-shadow-color);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+    }
+    
+    .main-nav.active {
+        display: flex;
+        max-height: 500px;
+        padding: 1rem 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    .nav-list li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-list a {
+        display: block;
+        padding: 1rem;
+    }
+
+    .dropdown-content {
+        position: static;
+        border: none;
+        box-shadow: none;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Fixes the hero section being cut off on small screens */
+    .hero-slider {
+        height: 60vh;
+        /* The flexbox behavior is causing the overflow, so we use position relative to contain the slides */
+        display: block; 
+    }
+    
+    .hero-slides {
+        /* This is the key change to fix the overflow */
+        display: block; 
+    }
+
+    .hero-slide {
+        /* Hiding the slides and using JS to make them visible */
+        display: none;
+        /* Ensure each slide takes up full width of container */
+        min-width: 100%; 
+        position: relative;
+    }
+
+    /* Shows only the active slide */
+    .hero-slide.active {
+        display: flex;
+    }
+
+    /* Hides the pagination dots to prevent overlap */
+    .hero-controls {
+        display: none;
+    }
+
+    /* Existing media query rules */
+    .dynamic-content {
+        flex-direction: column;
+    }
+    
+    .news-carousel-container,
+    .weather-widget-container {
+        width: 100%;
+    }
+
+    .news-carousel-inner {
+        scroll-snap-type: x mandatory;
+        overflow-x: scroll;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+}
+/* ======================================= */
+/* Partners Page & Card Styles */
+/* ======================================= */
+
+.partners-page {
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.partners-title {
+    color: var(--heading-color);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.partners-intro {
+    font-size: 1.1rem;
+    color: var(--secondary-text-color);
+    max-width: 800px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.6;
+}
+
+#partners-page-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: var(--surface-color);
+    padding: 2rem 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 1px solid var(--border-color);
+}
+
+.partner-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-image-container {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 1.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 3px solid var(--primary-color);
+}
+
+.partner-card:hover .card-image-container {
+    transform: scale(1.1);
+}
+
+.card-image-container .partner-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+    width: 100%;
+}
+
+.partner-name {
+    margin: 0 0 0.25rem;
+    font-size: 1.5rem;
+    color: var(--heading-color);
+}
+
+.partner-type {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.ratings {
+    color: gold;
+    margin-bottom: 1rem;
+}
+
+.card-details {
+    margin-top: 0.5rem;
+    text-align: left;
+    width: 100%;
+    color: var(--secondary-text-color);
+}
+
+.card-details p {
+    margin: 0.2rem 0;
+    font-size: 0.9rem;
+}
+
+.card-actions {
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+.testimonials-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--button-text-color);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonials-btn:hover {
+    background-color: var(--primary-hover-color);
+    transform: translateY(-2px);
+}
+
+/* ======================================= */
+/* Testimonial Modal Styles */
+/* ======================================= */
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1001; /* Higher than main header */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+}
+
+.modal-content {
+    background-color: var(--surface-color);
+    margin: 5% auto;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    max-width: 600px;
+    animation: slideIn 0.5s ease-out;
+    color: var(--main-text-color);
+}
+
+.modal-content h3 {
+    color: var(--heading-color);
+}
+
+.close-modal-btn {
+    color: var(--secondary-color);
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-modal-btn:hover,
+.close-modal-btn:focus {
+    color: var(--primary-color);
+}
+
+#testimonials-options {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+#testimonials-options button {
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--primary-color);
+    background-color: transparent;
+    color: var(--primary-color);
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#testimonials-options button:hover,
+#testimonials-options button.active {
+    background-color: var(--primary-color);
+    color: var(--button-text-color);
+}
+
+#modal-text p {
+    line-height: 1.6;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

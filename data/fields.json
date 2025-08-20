@@ -1,0 +1,91 @@
+[
+  {
+    "id": "field-01",
+    "name": "Bungoma Sports Ground",
+    "location": {
+      "city": "Bungoma",
+      "address": "Next to the county headquarters"
+    },
+    "field_image": "images/fields/bungoma-sports-ground.webp",
+    "capacity": 15000,
+    "facilities": ["Changing Rooms", "VIP Stands", "Floodlights"],
+    "accommodation": [
+      {
+        "name": "Bungoma Residency Hotel",
+        "distance_km": 1.5
+      },
+      {
+        "name": "Travellers Hotel Bungoma",
+        "distance_km": 2.0
+      }
+    ]
+  },
+  {
+    "id": "field-02",
+    "name": "Webuye Sports Complex",
+    "location": {
+      "city": "Webuye",
+      "address": "Off Webuye-Kitale Road"
+    },
+    "field_image": "images/fields/webuye-sports-complex.webp",
+    "capacity": 8000,
+    "facilities": ["Changing Rooms", "Parking"],
+    "accommodation": [
+      {
+        "name": "The Tourist Hotel",
+        "distance_km": 0.8
+      }
+    ]
+  },
+  {
+    "id": "field-03",
+    "name": "Kimilili Stadium",
+    "location": {
+      "city": "Kimilili",
+      "address": "Near Kimilili Vocational Training Center"
+    },
+    "field_image": "images/fields/kimilili-stadium.webp",
+    "capacity": 5000,
+    "facilities": ["Public Stands"],
+    "accommodation": [
+      {
+        "name": "Kimilili Grand Inn",
+        "distance_km": 1.2
+      }
+    ]
+  },
+  {
+    "id": "field-04",
+    "name": "Sirisia Football Pitch",
+    "location": {
+      "city": "Sirisia",
+      "address": "Next to Sirisia DEB Primary School"
+    },
+    "field_image": "images/fields/sirisia-football-pitch.webp",
+    "capacity": 2000,
+    "facilities": ["Goal Posts"],
+    "accommodation": [
+      {
+        "name": "Local Guest Houses",
+        "distance_km": 0.5
+      }
+    ]
+  },
+  {
+    "id": "field-05",
+    "name": "Bumula County Grounds",
+    "location": {
+      "city": "Bumula",
+      "address": "Behind Bumula Town Market"
+    },
+    "field_image": "images/fields/bumula-county-grounds.webp",
+    "capacity": 3000,
+    "facilities": ["Changing Rooms"],
+    "accommodation": [
+      {
+        "name": "Bumula Hotel",
+        "distance_km": 1.0
+      }
+    ]
+  }
+]

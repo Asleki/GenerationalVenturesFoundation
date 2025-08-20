@@ -1,0 +1,94 @@
+[
+  {
+    "id": "project-01",
+    "name": "Academic Excellence Initiative",
+    "description": "A collaborative project to enhance educational resources and infrastructure in local schools. The initiative focuses on providing modern learning materials, setting up computer labs, and offering mentorship programs to high-achieving students.",
+    "status": "ongoing",
+    "members_involved": [
+      {
+        "id": 3,
+        "name": "Future Scholars Foundation",
+        "role": "Lead Partner"
+      },
+      {
+        "id": 8,
+        "name": "St. Paul's High School",
+        "role": "Implementing Partner"
+      }
+    ],
+    "collaboration": true,
+    "images": [
+      "images/projects/project-01-image1.webp",
+      "images/projects/project-01-image2.webp"
+    ],
+    "start_date": "2024-04-10",
+    "end_date": null,
+    "location": "Bungoma County"
+  },
+  {
+    "id": "project-02",
+    "name": "Sustainable Agriculture Training Program",
+    "description": "An upcoming program designed to educate local farmers on sustainable and modern farming techniques. The project aims to improve crop yields, promote eco-friendly practices, and connect farmers to larger markets.",
+    "status": "upcoming",
+    "members_involved": [
+      {
+        "id": 10,
+        "name": "Bumula Farmers' Cooperative",
+        "role": "Lead Partner"
+      },
+      {
+        "id": 4,
+        "name": "Rural Development Alliance",
+        "role": "Technical Advisor"
+      }
+    ],
+    "collaboration": true,
+    "images": [
+      "images/projects/project-02-image1.webp"
+    ],
+    "start_date": "2025-01-15",
+    "end_date": null,
+    "location": "Bumula Sub-county"
+  },
+  {
+    "id": "project-03",
+    "name": "Clean Water for Cheptais Community",
+    "description": "A completed community development project that focused on providing a clean, accessible water source for the Cheptais community. The project involved installing a new borehole and setting up a water distribution system, significantly improving the health and well-being of the residents.",
+    "status": "ended",
+    "members_involved": [
+      {
+        "id": 9,
+        "name": "Cheptais Water Project",
+        "role": "Community Lead"
+      }
+    ],
+    "collaboration": false,
+    "images": [
+      "images/projects/project-03-image1.webp",
+      "images/projects/project-03-image2.webp"
+    ],
+    "start_date": "2023-09-01",
+    "end_date": "2024-03-25",
+    "location": "Cheptais, Bungoma County"
+  },
+  {
+    "id": "project-04",
+    "name": "Youth Sports Development League",
+    "description": "A dynamic sports league created to nurture young talent and promote healthy competition among youth teams. The league provides coaching, equipment, and tournament opportunities to help participants develop their skills and passion for sports.",
+    "status": "ongoing",
+    "members_involved": [
+      {
+        "id": 1,
+        "name": "Bungoma County Sports Association",
+        "role": "Organizer and Sponsor"
+      }
+    ],
+    "collaboration": false,
+    "images": [
+      "images/projects/project-04-image1.webp"
+    ],
+    "start_date": "2024-06-01",
+    "end_date": null,
+    "location": "Various fields in Bungoma County"
+  }
+]

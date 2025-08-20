@@ -1,0 +1,110 @@
+/* ======================================= */
+/* Get Involved Page Styles */
+/* ======================================= */
+.get-involved-page {
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.page-title {
+    color: var(--heading-color);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.page-intro {
+    font-size: 1.1rem;
+    color: var(--secondary-text-color);
+    max-width: 800px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.6;
+}
+
+.form-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--surface-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    color: var(--heading-color);
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: var(--main-text-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--background-color);
+    color: var(--main-text-color);
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(var(--primary-color-rgb), 0.2);
+}
+
+.form-group select {
+    appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%232b2b2b" class="bi bi-caret-down-fill" viewBox="0 0 16 16"><path d="M7.247 11.14c-.066.07-.123.138-.19.205-.19.183-.396.35-.615.51-.237.16-.48.307-.738.435-.25.122-.505.234-.76.326C4.832 12.87 4.5 13 4 13c-.5 0-.832-.13-.99-.17-.255-.092-.51-.204-.76-.326-.258-.128-.501-.275-.738-.435-.219-.16-.425-.327-.615-.51-.067-.067-.124-.135-.19-.205-.33-.33-.5-.7-.5-.73s-.1-.285-.1-.285.08-.255.08-.285l.135-.355.225-.565.345-.885.495-1.29.675-1.745.895-2.285.995-2.435.985-2.275.985-2.275.985-2.275.995-2.285.895-2.285.675-1.745.495-1.29.345-.885.225-.565.135-.355.08-.285.08-.285.5.7.5.73.33.33z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px;
+    padding-right: 2.25rem;
+}
+
+.hidden {
+    display: none;
+}
+
+.submit-btn {
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--button-text-color);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-hover-color);
+    transform: translateY(-2px);
+}
+
+/* Optional: Styles for the scroll feature on selects */
+.form-group select {
+    /* This will show a scrollbar if there are more options than can fit */
+    max-height: 150px;
+    overflow-y: auto;
+}

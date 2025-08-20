@@ -1,0 +1,276 @@
+[
+  {
+    "id": "team-01",
+    "name": "Bungoma High School",
+    "logo": "images/placeholder.webp",
+    "city": "Bungoma",
+    "jerseys": {
+      "home": "red",
+      "away": "white"
+    },
+    "boots": "black",
+    "socks": "red",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "David Wekesa"
+      },
+      {
+        "role": "Team Manager",
+        "name": "Collins Ochieng"
+      }
+    ],
+    "formations": ["4-4-2", "4-3-3"],
+    "physios": ["Mercy Akinyi"],
+    "team_rating": 85,
+    "games_played": 10,
+    "wins": 7,
+    "losses": 2,
+    "draws": 1,
+    "goals_scored": 25,
+    "goals_conceded": 10
+  },
+  {
+    "id": "team-02",
+    "name": "St. Mary's Boys",
+    "logo": "images/placeholder.webp",
+    "city": "Webuye",
+    "jerseys": {
+      "home": "blue",
+      "away": "white"
+    },
+    "boots": "yellow",
+    "socks": "blue",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Fred Barasa"
+      }
+    ],
+    "formations": ["4-3-3", "3-5-2"],
+    "physios": ["Esther Mutua"],
+    "team_rating": 78,
+    "games_played": 10,
+    "wins": 6,
+    "losses": 3,
+    "draws": 1,
+    "goals_scored": 18,
+    "goals_conceded": 12
+  },
+  {
+    "id": "team-03",
+    "name": "Friends School Kamusinga",
+    "logo": "images/placeholder.webp",
+    "city": "Kimilili",
+    "jerseys": {
+      "home": "green",
+      "away": "yellow"
+    },
+    "boots": "black",
+    "socks": "green",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Samuel Ouma"
+      }
+    ],
+    "formations": ["4-4-2"],
+    "physios": ["Joseph Maina"],
+    "team_rating": 65,
+    "games_played": 10,
+    "wins": 5,
+    "losses": 4,
+    "draws": 1,
+    "goals_scored": 15,
+    "goals_conceded": 15
+  },
+  {
+    "id": "team-04",
+    "name": "Lugulu Girls",
+    "logo": "images/placeholder.webp",
+    "city": "Webuye",
+    "jerseys": {
+      "home": "purple",
+      "away": "white"
+    },
+    "boots": "pink",
+    "socks": "purple",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Grace Atieno"
+      }
+    ],
+    "formations": ["3-5-2"],
+    "physios": ["Irene Kwamboka"],
+    "team_rating": 92,
+    "games_played": 10,
+    "wins": 8,
+    "losses": 1,
+    "draws": 1,
+    "goals_scored": 30,
+    "goals_conceded": 8
+  },
+  {
+    "id": "team-05",
+    "name": "Kibabii Boys",
+    "logo": "images/placeholder.webp",
+    "city": "Bungoma",
+    "jerseys": {
+      "home": "yellow",
+      "away": "blue"
+    },
+    "boots": "white",
+    "socks": "yellow",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Moses Wanyonyi"
+      }
+    ],
+    "formations": ["4-3-3"],
+    "physios": ["Susan Nyongesa"],
+    "team_rating": 55,
+    "games_played": 10,
+    "wins": 4,
+    "losses": 5,
+    "draws": 1,
+    "goals_scored": 12,
+    "goals_conceded": 16
+  },
+  {
+    "id": "team-06",
+    "name": "Misikhu Girls",
+    "logo": "images/placeholder.webp",
+    "city": "Misikhu",
+    "jerseys": {
+      "home": "pink",
+      "away": "grey"
+    },
+    "boots": "white",
+    "socks": "pink",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Cynthia Chebet"
+      }
+    ],
+    "formations": ["4-5-1"],
+    "physios": ["Peter Mungai"],
+    "team_rating": 45,
+    "games_played": 10,
+    "wins": 3,
+    "losses": 6,
+    "draws": 1,
+    "goals_scored": 10,
+    "goals_conceded": 20
+  },
+  {
+    "id": "team-07",
+    "name": "Bumula Boys",
+    "logo": "images/placeholder.webp",
+    "city": "Bumula",
+    "jerseys": {
+      "home": "orange",
+      "away": "black"
+    },
+    "boots": "black",
+    "socks": "orange",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Josephat Njoroge"
+      }
+    ],
+    "formations": ["4-4-2"],
+    "physios": ["Beatrice Waithera"],
+    "team_rating": 30,
+    "games_played": 10,
+    "wins": 2,
+    "losses": 7,
+    "draws": 1,
+    "goals_scored": 8,
+    "goals_conceded": 25
+  },
+  {
+    "id": "team-08",
+    "name": "St. Luke's High School",
+    "logo": "images/placeholder.webp",
+    "city": "Kimilili",
+    "jerseys": {
+      "home": "maroon",
+      "away": "gold"
+    },
+    "boots": "white",
+    "socks": "maroon",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Daniel Kemei"
+      }
+    ],
+    "formations": ["4-3-3"],
+    "physios": ["Lilian Wambui"],
+    "team_rating": 68,
+    "games_played": 10,
+    "wins": 5,
+    "losses": 4,
+    "draws": 1,
+    "goals_scored": 17,
+    "goals_conceded": 14
+  },
+  {
+    "id": "team-09",
+    "name": "Cheptais High School",
+    "logo": "images/placeholder.webp",
+    "city": "Cheptais",
+    "jerseys": {
+      "home": "light blue",
+      "away": "dark blue"
+    },
+    "boots": "silver",
+    "socks": "light blue",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Philip Odhiambo"
+      }
+    ],
+    "formations": ["5-4-1"],
+    "physios": ["Mary Muthoni"],
+    "team_rating": 20,
+    "games_played": 10,
+    "wins": 1,
+    "losses": 8,
+    "draws": 1,
+    "goals_scored": 5,
+    "goals_conceded": 30
+  },
+  {
+    "id": "team-10",
+    "name": "Sirisia Boys",
+    "logo": "images/placeholder.webp",
+    "city": "Sirisia",
+    "jerseys": {
+      "home": "dark green",
+      "away": "white"
+    },
+    "boots": "orange",
+    "socks": "dark green",
+    "officials": [
+      {
+        "role": "Head Coach",
+        "name": "Robert Kiprono"
+      }
+    ],
+    "formations": ["4-3-3"],
+    "physios": ["Kennedy Otieno"],
+    "team_rating": 95,
+    "games_played": 10,
+    "wins": 9,
+    "losses": 1,
+    "draws": 0,
+    "goals_scored": 35,
+    "goals_conceded": 5
+  }
+]

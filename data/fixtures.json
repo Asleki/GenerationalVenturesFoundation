@@ -1,0 +1,172 @@
+[
+  {
+    "fixture_id": "fixture-01",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-15",
+    "time": "14:00",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-01",
+    "away_team_id": "team-02",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-02",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-16",
+    "time": "16:30",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-03",
+    "away_team_id": "team-04",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-03",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-17",
+    "time": "15:00",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-05",
+    "away_team_id": "team-06",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-04",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-18",
+    "time": "10:00",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-07",
+    "away_team_id": "team-08",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-05",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-19",
+    "time": "13:45",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-09",
+    "away_team_id": "team-10",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-06",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-20",
+    "time": "14:00",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-01",
+    "away_team_id": "team-03",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-07",
+    "tournament_id": "tournament-01",
+    "date": "2024-03-20",
+    "time": "16:00",
+    "location": "Bungoma County Stadium",
+    "home_team_id": "team-02",
+    "away_team_id": "team-04",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-08",
+    "tournament_id": "tournament-02",
+    "date": "2024-05-10",
+    "time": "15:30",
+    "location": "Kakamega County Stadium",
+    "home_team_id": "team-05",
+    "away_team_id": "team-07",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-09",
+    "tournament_id": "tournament-02",
+    "date": "2024-05-11",
+    "time": "13:00",
+    "location": "Kakamega County Stadium",
+    "home_team_id": "team-06",
+    "away_team_id": "team-08",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-10",
+    "tournament_id": "tournament-02",
+    "date": "2024-05-12",
+    "time": "15:00",
+    "location": "Kakamega County Stadium",
+    "home_team_id": "team-09",
+    "away_team_id": "team-10",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-11",
+    "tournament_id": "tournament-02",
+    "date": "2024-05-13",
+    "time": "11:00",
+    "location": "Kakamega County Stadium",
+    "home_team_id": "team-05",
+    "away_team_id": "team-09",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-12",
+    "tournament_id": "tournament-02",
+    "date": "2024-05-14",
+    "time": "14:30",
+    "location": "Kakamega County Stadium",
+    "home_team_id": "team-06",
+    "away_team_id": "team-10",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-13",
+    "tournament_id": "tournament-03",
+    "date": "2024-08-01",
+    "time": "16:00",
+    "location": "Nyayo National Stadium, Nairobi",
+    "home_team_id": "team-01",
+    "away_team_id": "team-04",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-14",
+    "tournament_id": "tournament-03",
+    "date": "2024-08-02",
+    "time": "13:30",
+    "location": "Nyayo National Stadium, Nairobi",
+    "home_team_id": "team-02",
+    "away_team_id": "team-03",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-15",
+    "tournament_id": "tournament-03",
+    "date": "2024-08-03",
+    "time": "15:00",
+    "location": "Nyayo National Stadium, Nairobi",
+    "home_team_id": "team-05",
+    "away_team_id": "team-08",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-16",
+    "tournament_id": "tournament-04",
+    "date": "2024-11-20",
+    "time": "14:00",
+    "location": "Webuye Sports Grounds",
+    "home_team_id": "team-06",
+    "away_team_id": "team-09",
+    "status": "upcoming"
+  },
+  {
+    "fixture_id": "fixture-17",
+    "tournament_id": "tournament-04",
+    "date": "2024-11-21",
+    "time": "15:30",
+    "location": "Webuye Sports Grounds",
+    "home_team_id": "team-07",
+    "away_team_id": "team-10",
+    "status": "upcoming"
+  }
+]

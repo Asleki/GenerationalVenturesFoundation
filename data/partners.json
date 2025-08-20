@@ -1,0 +1,62 @@
+[
+  {
+    "id": "partner-01",
+    "name": "Bungoma Business Hub",
+    "type": "Empowering Businesses",
+    "date_joined": "2023-01-10",
+    "testimonial_about_gvf": "Generational Ventures Foundation has been instrumental in providing us with the resources and network we needed to expand our training programs. Their commitment to local economic growth is truly inspiring.",
+    "testimonial_about_partner": "The team at Bungoma Business Hub is highly professional and dedicated. Their expertise in business development has been invaluable in our shared projects.",
+    "collaborating_with": null,
+    "logo": "images/placeholder.webp",
+    "contact": {
+      "phone": "+254712345678",
+      "email": "info@bungomabusinesshub.org",
+      "website": "https://www.bungomabusinesshub.org"
+    }
+  },
+  {
+    "id": "partner-02",
+    "name": "Kibabii CBO",
+    "type": "Child/Needy Support",
+    "date_joined": "2022-05-20",
+    "testimonial_about_gvf": "We are proud to partner with Generational Ventures Foundation. Their support has enabled us to reach more children and families in need, ensuring our community initiatives have a lasting impact.",
+    "testimonial_about_partner": "Kibabii CBO operates with incredible compassion and efficiency. Their on-the-ground work is critical, and we've seen firsthand the positive change they bring to people's lives.",
+    "collaborating_with": null,
+    "logo": "images/placeholder.webp",
+    "contact": {
+      "phone": "+254721987654",
+      "email": "contact@kibabiicbo.org",
+      "website": "https://www.kibabiicbo.org"
+    }
+  },
+  {
+    "id": "partner-03",
+    "name": "Women in Leadership Bungoma",
+    "type": "Empowering Women Leadership",
+    "date_joined": "2023-11-05",
+    "testimonial_about_gvf": "The foundation's partnership has elevated our mentorship programs, allowing us to empower a new generation of female leaders. Their belief in our mission has made a real difference.",
+    "testimonial_about_partner": "Working with Women in Leadership Bungoma has been a privilege. Their vision and dedication to gender equality are a powerful force for good in the community.",
+    "collaborating_with": null,
+    "logo": "images/placeholder.webp",
+    "contact": {
+      "phone": "+254733445566",
+      "email": "info@womeninleadership.org",
+      "website": "https://www.womeninleadershipbungoma.org"
+    }
+  },
+  {
+    "id": "partner-04",
+    "name": "The Wanyonyi Family",
+    "type": "Individual Sponsor",
+    "date_joined": "2024-02-18",
+    "testimonial_about_gvf": "Generational Ventures Foundation is a beacon of hope in our community. Their transparency and passion for development projects gave us confidence in our decision to sponsor the memorial shield.",
+    "testimonial_about_partner": "The Wanyonyi Family's generous sponsorship of the Masinde Wanyonyi Memorial Shield has created a lasting legacy for local sports. We are deeply grateful for their support.",
+    "collaborating_with": "Bungoma County Sports Association",
+    "logo": "images/placeholder.webp",
+    "contact": {
+      "phone": "+254744112233",
+      "email": "wanyonyifamily@example.com",
+      "website": null
+    }
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "tournament-01",
+    "name": "Bungoma County School Games",
+    "start_date": "2024-03-15",
+    "end_date": "2024-03-20",
+    "location": "Bungoma County Stadium",
+    "organizers": [
+      {
+        "role": "Tournament Director",
+        "name": "David Wekesa"
+      },
+      {
+        "role": "Event Coordinator",
+        "name": "Esther Wangui"
+      }
+    ],
+    "sponsors": [
+      {
+        "name": "Tech Corp Kenya",
+        "type": "corporate"
+      },
+      {
+        "name": "Jane Muthoni Foundation",
+        "type": "individual"
+      }
+    ],
+    "rewards": {
+      "team": {
+        "first_place": "County Champions Trophy & KES 50,000",
+        "second_place": "Silver Medal & KES 20,000"
+      },
+      "individual": {
+        "top_scorer": "Golden Boot Trophy",
+        "most_valuable_player": "MVP Shield"
+      }
+    }
+  },
+  {
+    "id": "tournament-02",
+    "name": "Western Region Football Championship",
+    "start_date": "2024-05-10",
+    "end_date": "2024-05-15",
+    "location": "Kakamega County Stadium",
+    "organizers": [
+      {
+        "role": "Tournament Director",
+        "name": "John Omondi"
+      },
+      {
+        "role": "Media Manager",
+        "name": "Lilian Chebet"
+      }
+    ],
+    "sponsors": [
+      {
+        "name": "Sports Gear Inc.",
+        "type": "corporate"
+      }
+    ],
+    "rewards": {
+      "team": {
+        "first_place": "Regional Champions Trophy & KES 100,000",
+        "second_place": "Silver Medal & KES 40,000"
+      },
+      "individual": {
+        "top_scorer": "Golden Boot & KES 5,000",
+        "best_goalkeeper": "Golden Glove"
+      }
+    }
+  },
+  {
+    "id": "tournament-03",
+    "name": "National Youth Football Cup",
+    "start_date": "2024-08-01",
+    "end_date": "2024-08-08",
+    "location": "Nyayo National Stadium, Nairobi",
+    "organizers": [
+      {
+        "role": "National Director",
+        "name": "Alex Onyango"
+      }
+    ],
+    "sponsors": [
+      {
+        "name": "Kenya Football Association",
+        "type": "corporate"
+      },
+      {
+        "name": "Peter Kamau",
+        "type": "individual"
+      }
+    ],
+    "rewards": {
+      "team": {
+        "first_place": "National Cup Trophy & KES 250,000",
+        "second_place": "National Runners-up Shield & KES 100,000"
+      },
+      "individual": {
+        "top_scorer": "Golden Boot Award",
+        "best_player": "Golden Ball Award",
+        "fair_play_award": "Certificate of Recognition"
+      }
+    }
+  },
+  {
+    "id": "tournament-04",
+    "name": "Masinde Wanyonyi Memorial Shield",
+    "start_date": "2024-11-20",
+    "end_date": "2024-11-25",
+    "location": "Webuye Sports Grounds",
+    "organizers": [
+      {
+        "role": "Head Organizer",
+        "name": "Sarah Barasa"
+      }
+    ],
+    "sponsors": [
+      {
+        "name": "The Wanyonyi Family",
+        "type": "individual"
+      },
+      {
+        "name": "Bungoma County Bank",
+        "type": "corporate"
+      }
+    ],
+    "rewards": {
+      "team": {
+        "first_place": "Memorial Shield & KES 80,000",
+        "second_place": "KES 30,000"
+      },
+      "individual": {
+        "top_scorer": "Trophy",
+        "man_of_the_match": "Medal"
+      }
+    }
+  }
+]

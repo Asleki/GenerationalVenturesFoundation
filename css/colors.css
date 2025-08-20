@@ -1,0 +1,55 @@
+/*
+ * ========================================
+ * Light Mode (Default) Color Variables
+ * ========================================
+ */
+:root {
+    /* Primary Colors */
+    --primary-color: #007bff; /* A vibrant blue for buttons, links, etc. */
+    --primary-hover-color: #0056b3;
+
+    /* Secondary Colors */
+    --secondary-color: #6c757d; /* A neutral gray for less prominent elements */
+
+    /* Background and Text Colors */
+    --background-color: #ffffff; /* White background */
+    --surface-color: #f8f9fa; /* Light gray for cards and sections */
+    --text-color: #212529; /* Dark gray/black for main text */
+    --heading-color: #343a40; /* Slightly darker for headings */
+
+    /* Border and Shadow */
+    --border-color: #dee2e6;
+    --box-shadow-color: rgba(0, 0, 0, 0.1);
+
+    /* UI Elements */
+    --input-background: #e9ecef;
+    --button-text-color: #ffffff;
+}
+
+/*
+ * ========================================
+ * Dark Mode Color Variables
+ * ========================================
+ */
+body.dark-mode {
+    /* Primary Colors */
+    --primary-color: #6a8cff;
+    --primary-hover-color: #4f73ff;
+
+    /* Secondary Colors */
+    --secondary-color: #adb5bd;
+
+    /* Background and Text Colors */
+    --background-color: #121212;
+    --surface-color: #1e1e1e;
+    --text-color: #e0e0e0;
+    --heading-color: #f0f0f0;
+
+    /* Border and Shadow */
+    --border-color: #363636;
+    --box-shadow-color: rgba(0, 0, 0, 0.4);
+
+    /* UI Elements */
+    --input-background: #2c2c2c;
+    --button-text-color: #ffffff;
+}
